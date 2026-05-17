@@ -1,0 +1,64 @@
+==============================================================
+  TASK 1: IGV (Integrative Genomics Viewer) - BRCA2 Gene
+  Gene: BRCA2  |  Ensembl ID: ENSG00000139618  |  Chr13
+==============================================================
+
+STEP-BY-STEP GUIDE TO VIEW BRCA2 IN IGV
+-----------------------------------------
+
+1. DOWNLOAD & INSTALL IGV
+   - Go to: https://software.broadinstitute.org/software/igv/download
+   - Download the appropriate version for your OS (Windows / Mac / Linux)
+   - Install on your LOCAL COMPUTER (NOT on Google Drive)
+   - Requires Java 11 or higher
+
+2. LAUNCH IGV
+   - Open IGV Desktop application
+   - Default genome loaded may be hg19; you need hg38 (GRCh38)
+
+3. SELECT THE CORRECT GENOME
+   - Top-left dropdown → Click "More..."
+   - Select: Human (GRCh38/hg38)
+   - OR go to: Genomes → Load Genome from Server → select hg38
+
+4. NAVIGATE TO BRCA2
+   Method A (Gene Name):
+   - In the search bar (top center), type:  BRCA2
+   - Press Enter or click "Go"
+
+   Method B (Genomic Coordinates):
+   - Type:  chr13:32,315,086-32,400,266
+   - Press Enter
+
+   Method C (Ensembl ID):
+   - Type:  ENSG00000139618
+   - Press Enter
+
+5. WHAT YOU WILL SEE
+   - BRCA2 is located on Chromosome 13, long arm (13q12.3)
+   - The gene spans ~84 kb
+   - You will see the RefSeq/Ensembl gene track showing exons (thick blocks)
+     and introns (thin lines/arrows)
+   - BRCA2 has 27 exons
+
+6. USEFUL IGV FEATURES FOR YOUR ASSIGNMENT
+   - Zoom in/out using the +/- slider (top right)
+   - Right-click on the gene track → "Expanded" view to see all transcripts
+   - View → Show Gene Names
+   - To load BAM/VCF files: File → Load from File
+
+7. TAKE A SCREENSHOT
+   - File → Save Image (PNG/SVG) to capture your IGV view
+   - Include this screenshot in your assignment submission
+
+KEY FACTS ABOUT BRCA2 (for your report):
+   - Full name: Breast Cancer type 2 susceptibility protein
+   - Location: Chromosome 13q12.3
+   - Strand: Plus (+) strand
+   - Gene length: ~84,195 bp
+   - Exons: 27 exons
+   - Function: DNA double-strand break repair via homologous recombination
+   - Clinical significance: Mutations → increased risk of breast, ovarian,
+     pancreatic, and prostate cancers
+
+==============================================================
